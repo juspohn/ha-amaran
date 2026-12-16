@@ -1,0 +1,28 @@
+{
+ "config": {
+  "step": {
+   "user": {
+    "title": "amaran video lights",
+    "description": "Network key, application key and lights from the amaran app (database of the desktop app).",
+    "data": {
+     "net_key": "Network key",
+     "app_key": "Application key",
+     "lichter": "Lights (JSON)"
+    }
+   }
+  },
+  "error": {
+   "invalid": "Invalid key or light list."
+  },
+  "abort": {
+   "already_configured": "Already configured."
+  }
+ },
+ "entity": {
+  "light": {
+   "all": {
+    "name": "All"
+   }
+  }
+ }
+}

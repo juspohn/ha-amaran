@@ -1,0 +1,17 @@
+{
+  "domain": "amaran",
+  "name": "amaran video lights",
+  "codeowners": [
+    "@juspohn"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth"
+  ],
+  "documentation": "https://github.com/juspohn/ha-amaran",
+  "integration_type": "hub",
+  "iot_class": "assumed_state",
+  "requirements": [],
+  "version": "0.1.0",
+  "issue_tracker": "https://github.com/juspohn/ha-amaran/issues"
+}

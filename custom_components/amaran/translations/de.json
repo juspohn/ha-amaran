@@ -1,0 +1,28 @@
+{
+ "config": {
+  "step": {
+   "user": {
+    "title": "amaran Videolichter",
+    "description": "Netzschlüssel und Lichter aus der amaran-App (Datenbank der Mac-App).",
+    "data": {
+     "net_key": "Netzschlüssel",
+     "app_key": "Anwendungsschlüssel",
+     "lichter": "Lichter (JSON)"
+    }
+   }
+  },
+  "error": {
+   "invalid": "Schlüssel oder Lichterliste ungültig."
+  },
+  "abort": {
+   "already_configured": "Schon eingerichtet."
+  }
+ },
+ "entity": {
+  "light": {
+   "all": {
+    "name": "Alle"
+   }
+  }
+ }
+}
