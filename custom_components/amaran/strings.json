@@ -2,7 +2,7 @@
  "config": {
   "step": {
    "user": {
-    "title": "amaran video lights",
+    "title": "Amaran Video Lights",
     "description": "Network key, application key and lights from the amaran app (database of the desktop app).",
     "data": {
      "net_key": "Network key",

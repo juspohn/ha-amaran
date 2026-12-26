@@ -1,6 +1,6 @@
 {
   "domain": "amaran",
-  "name": "amaran video lights",
+  "name": "Amaran Video Lights",
   "codeowners": [
     "@juspohn"
   ],
@@ -12,6 +12,6 @@
   "integration_type": "hub",
   "iot_class": "assumed_state",
   "requirements": [],
-  "version": "0.1.1",
+  "version": "0.1.2",
   "issue_tracker": "https://github.com/juspohn/ha-amaran/issues"
 }

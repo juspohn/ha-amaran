@@ -1,6 +1,6 @@
-# ha-amaran
+# Amaran Video Lights (ha-amaran)
 
-Home Assistant custom integration `amaran` (version 0.1.1): control amaran (Aputure) Bluetooth-mesh video lights locally, over the Bluetooth adapters Home Assistant already has.
+Home Assistant custom integration `amaran` (version 0.1.2): control amaran (Aputure) Bluetooth-mesh video lights locally, over the Bluetooth adapters Home Assistant already has.
 
 ## What it is
 
@@ -13,7 +13,7 @@ A local, cloud-free integration that talks to amaran lights through the Bluetoot
 - Sends commands over a short-lived GATT connection to whichever configured light has the best signal; the connection is dropped after 45 seconds without a command.
 - Keeps its own mesh sequence number persistent (stored in Home Assistant storage, reserved in blocks) so messages are not rejected as replays after a restart.
 
-## Supported in the current version (0.1.1)
+## Supported in the current version (0.1.2)
 
 - On / off.
 - Brightness (1-255 mapped to the light's 0.1 % steps).
@@ -45,7 +45,7 @@ This repository is private and is not a default HACS repository, so install manu
 
 ## Setup
 
-1. Settings -> Devices & services -> Add integration -> "amaran video lights" (a configuration dialog; there is no YAML).
+1. Settings -> Devices & services -> Add integration -> "Amaran Video Lights" (a configuration dialog; there is no YAML).
 2. Enter the network key, the application key and the lights as JSON, for example:
    `[{"name": "Verge #1", "adresse": 3, "mac": "AA:BB:CC:DD:EE:FF", "min_k": 2700, "max_k": 6500}]`
    (keys `adresse` = mesh unicast address as a number, `mac`, `name` are required; `min_k` / `max_k` are optional).

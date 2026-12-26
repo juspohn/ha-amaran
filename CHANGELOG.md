@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+No functional change. The integration is now named "Amaran Video Lights" (German: "Amaran Videolichter") in the manifest, the setup dialog and the README. Domain, entities and device names are unchanged.
+
 ## 0.1.1
 
 No functional change. First version installed from this repository by the package manager (install and rollback verified).

@@ -33,7 +33,7 @@ class AmaranFlow(ConfigFlow, domain=DOMAIN):
             else:
                 await self.async_set_unique_id("amaran_mesh")
                 self._abort_if_unique_id_configured()
-                return self.async_create_entry(title="amaran video lights",
+                return self.async_create_entry(title="Amaran Video Lights",
                                                data={CONF_NET_KEY: net_key, CONF_APP_KEY: app_key, CONF_LIGHTS: lights})
         return self.async_show_form(step_id="user", errors=errors, data_schema=vol.Schema({
             vol.Required(CONF_NET_KEY): str, vol.Required(CONF_APP_KEY): str,

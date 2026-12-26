@@ -1,4 +1,4 @@
-"""amaran video lights over Home Assistant's Bluetooth (mesh proxy, local)."""
+"""Amaran Video Lights over Home Assistant's Bluetooth (mesh proxy, local)."""
 from __future__ import annotations
 
 from homeassistant.config_entries import ConfigEntry
