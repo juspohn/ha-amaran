@@ -23,7 +23,7 @@ A local, cloud-free integration that talks to amaran lights through the Bluetoot
 - Developed and used with two models (Verge, Halo 60x). Other amaran mesh lights may work but are untested.
 - Not supported: RGB / HSI / effects / presets, reading real state, adding or removing lights from Home Assistant (do that in the amaran app).
 
-## What it adds compared to existing integrations
+## Based on / extends
 
 - Home Assistant core has no amaran/Aputure integration. As far as I could find, the existing community approach is an ESPHome-based bridge (amble-home) that joins your mesh as an extra node and reads state back; it needs an additional ESP32 board but supports color and state read-back. This integration needs no extra hardware: it uses Home Assistant's own Bluetooth stack (local adapter or a connectable Bluetooth proxy), at the price of assumed state and white-only control.
 - Similar mesh integrations exist for other brands (for example Godox BLE Mesh, Haefele Connect Mesh); they do not speak the amaran command set.
@@ -36,28 +36,41 @@ A local, cloud-free integration that talks to amaran lights through the Bluetoot
 - Python package `cryptography` (already part of Home Assistant); `bleak-retry-connector` (part of the Bluetooth integration).
 - The lights must already be set up in the official amaran app. You need the mesh **network key** and **application key** (32 hex characters each) and for every light its mesh unicast address, Bluetooth MAC address and name. These are stored in the amaran desktop app's database; extracting them is up to you.
 
-## Installation / setup
+## Installation
 
 This repository is private and is not a default HACS repository, so install manually:
 
 1. Copy the folder `custom_components/amaran` into the `custom_components` folder of your Home Assistant configuration.
 2. Restart Home Assistant.
-3. Settings -> Devices & services -> Add integration -> "amaran video lights".
-4. Enter the network key, the application key and the lights as JSON, for example:
+
+## Setup
+
+1. Settings -> Devices & services -> Add integration -> "amaran video lights" (a configuration dialog; there is no YAML).
+2. Enter the network key, the application key and the lights as JSON, for example:
    `[{"name": "Verge #1", "adresse": 3, "mac": "AA:BB:CC:DD:EE:FF", "min_k": 2700, "max_k": 6500}]`
    (keys `adresse` = mesh unicast address as a number, `mac`, `name` are required; `min_k` / `max_k` are optional).
 
-## Configuration / options
-
 There are no options after setup. The values above are stored in the config entry. Only one entry (`unique_id` `amaran_mesh`) is allowed.
 
-## Limitations / known issues
+## Known limits
 
 - Assumed state only; if you change a light with the amaran app or a remote, Home Assistant does not notice.
 - The amaran app may hold the Bluetooth connection of a light; close it if connecting fails.
 - Only the Telink white-temperature command is implemented.
 - No options flow, no reconfigure flow, no automated discovery.
 - Translations: English (base) and German.
+
+## Update
+
+Install a newer release: replace the whole folder `custom_components/amaran` with the one from the release tag (delete files that no longer exist) and restart Home Assistant. Read `CHANGELOG.md` first.
+
+## Rollback
+
+Install an older release tag the same way (replace the whole folder, restart). Take a backup of your Home Assistant configuration before updating; if a newer version changed stored data, restore that backup.
+
+## Removal
+
+Delete the integration entry under Settings -> Devices & services, delete the folder `custom_components/amaran` and restart Home Assistant. The stored mesh sequence number (a file `amaran.<entry id>.seq` in the `.storage` folder) remains and can be deleted by hand.
 
 ## License
 
