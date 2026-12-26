@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+No functional change. First version installed from this repository by the package manager (install and rollback verified).
+
 ## 0.1.0
 
 First release.
