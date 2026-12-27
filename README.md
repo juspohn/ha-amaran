@@ -78,4 +78,4 @@ Delete the integration entry under Settings -> Devices & services, delete the fo
 
 ## License
 
-Not yet specified.
+MIT License. See the [LICENSE](LICENSE) file.
