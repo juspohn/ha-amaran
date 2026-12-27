@@ -60,6 +60,10 @@ There are no options after setup. The values above are stored in the config entr
 - No options flow, no reconfigure flow, no automated discovery.
 - Translations: English (base) and German.
 
+## Credentials
+
+This repository contains no credentials. The Bluetooth mesh network key and application key are not part of the code or of this repository: you enter them once in the setup dialog in Home Assistant (config flow, Settings -> Devices & services). They are stored only in the config entry inside your own Home Assistant configuration (`.storage`), never in this repository. There is no YAML configuration and no options flow.
+
 ## Update
 
 Install a newer release: replace the whole folder `custom_components/amaran` with the one from the release tag (delete files that no longer exist) and restart Home Assistant. Read `CHANGELOG.md` first.
