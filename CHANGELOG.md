@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.3
+
+No functional change.
+
+- Translations: README, `strings.json` and `translations/en.json` / `de.json` are complete and have identical keys; the repository is public and carries an MIT license.
+- Package metadata (manifest links) points to the public repository.
+
 ## 0.1.2
 
 No functional change. The integration is now named "Amaran Video Lights" (German: "Amaran Videolichter") in the manifest, the setup dialog and the README. Domain, entities and device names are unchanged.
